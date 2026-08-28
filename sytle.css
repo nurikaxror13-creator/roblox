@@ -1,0 +1,376 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+
+    align-items: center;
+    background-color: blue;
+}
+
+nav img {
+    height: 50px;
+    border-radius: 10px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.link {
+    display: flex;
+    gap: 30px;
+}
+
+img {
+    height: 80%;
+}
+
+.box1 {
+    height: 800px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxtGNFLupHYdVMZ7R9TkMvF_nbR23EP5q36F_OHYSo7g&s=10);
+    background-position: center;
+    background-size: cover;
+}
+
+.box2 {
+    height: 800px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAtWzAFm39F6e3Bf98cmXsaDbuqr4qdKmdxlA7RHRKFw&s=10);
+    background-position: center;
+    background-size: cover;
+}
+
+.box3 {
+    height: 800px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCo9DB1o-qgGABquca0pmIJWaaYsNpCOa5Jty9G-BRxYiEgJFAB0UgCcI&s=10);
+    background-position: center;
+    background-size: cover;
+}
+
+.box4 {
+    height: 675px;
+    background: url(https://cms-media.roblox.com/assets/beb620e3-c9a8-499e-c6d7-7ec074cbcf59.webp);
+    background-position: center;
+    background-size: cover;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+footer {
+    background-color: #1e1e1e;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+}
+
+footer p {
+    color: #0062ff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#tepaga-chiqish {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #1e1e1e;
+    color: #8ab4f8;
+    border: 2px solid #8ab4f8;
+    border-radius: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#tepaga-chiqish:hover {
+    background-color: #8ab4f8;
+    color: #1e1e1e;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=swap');
+
+.nav-logolar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0000ff;
+    padding: 15px 30px;
+}
+
+a {
+    background-color: blue;
+    padding: 3px 25px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+
+
+}
+
+a:hover {
+
+    color: rgb(249, 251, 255);
+    background-color: rgb(255, 0, 0);
+    border: 1px solid wheat;
+}
+
+.oyinar-yozuvi {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0px #00008b, 5px 5px 15px rgba(0, 0, 0, 0.4);
+    text-transform: capitalize;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.oyinar-yozuvi:hover {
+    transform: scale(1.05);
+    color: #f1c40f;
+    text-shadow: 3px 3px 0px #d35400, 5px 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.nav-item {
+    color: #ffffff;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-item:hover {
+    color: #ffcc00;
+}
+
+.games-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.game-card {
+    background-color: #1e1e24;
+    border-radius: 15px;
+    width: 300px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #333;
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 102, 255, 0.5);
+}
+
+.game-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.game-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.game-info h3 {
+    color: #ffffff;
+    font-size: 22px;
+    font-family: Arial, sans-serif;
+}
+
+.game-info p {
+    color: #b3b3b3;
+    font-size: 14px;
+    line-height: 1.5;
+    font-family: Arial, sans-serif;
+}
+
+.game-players {
+    color: #00ff88;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.btn-play {
+    display: inline-block;
+    text-align: center;
+    background-color: #0055ff;
+    color: #ffffff;
+    padding: 10px 0;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+.btn-play:hover {
+    background-color: #ff0055;
+    color: #ffffff;
+    border: none;
+}
+
+.robux-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.robux-card {
+    background-color: #1e1e24;
+    border-radius: 15px;
+    width: 280px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border: 1px solid #333;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.robux-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 255, 136, 0.3);
+}
+
+.robux-card.popular {
+    border: 2px solid #00ff88;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #00ff88;
+    color: #000;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.robux-icon {
+    font-size: 40px;
+    font-weight: bold;
+    color: #00ff88;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.robux-card h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.price {
+    color: #b3b3b3;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.buy-btn {
+    width: 100%;
+    background-color: #00ff88;
+    color: #000000;
+    border: none;
+    padding: 12px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+.buy-btn:hover {
+    background-color: #00cc6a;
+}
+
+.exit-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.exit-btn {
+    background-color: #ff3b30;
+    color: #ffffff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-family: Arial, sans-serif;
+}
+
+.exit-btn:hover {
+    background-color: #d70015;
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: black;
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pop p {
+    color: #ff0000;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-align: center;
+    margin: 0;
+}
